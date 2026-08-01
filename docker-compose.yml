@@ -1,0 +1,19 @@
+services:
+  api:
+    build: ./backend
+    env_file: .env
+    environment:
+      DATABASE_URL: ${DOCKER_DATABASE_URL:-sqlite:////app/data/portfolio.db}
+    volumes:
+      - uploads:/app/uploads
+      - database:/app/data
+    ports: ["8000:8000"]
+  web:
+    build: ./frontend
+    environment:
+      VITE_API_URL: /api/v1
+    ports: ["5173:80"]
+    depends_on: [api]
+volumes:
+  uploads:
+  database:

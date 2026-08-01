@@ -1,0 +1,469 @@
+{
+  "version": "2026-07-27T09:34:41.258465+00:00",
+  "hero": {
+    "eyebrow": "AI systems · Backend infrastructure · Automation",
+    "statement": "I build intelligent backend systems, AI-assisted applications, automation workflows, and practical machine-learning products.",
+    "roles": [
+      "AI-focused Backend Developer",
+      "Full-Stack Developer",
+      "Prompt Engineer",
+      "AI/ML Practitioner"
+    ]
+  },
+  "about": "I’m a CSE graduate in Dhaka focused on backend engineering, AI-assisted products, automation, APIs, databases, and production-oriented application development.",
+  "projects": [
+    {
+      "id": 1,
+      "title": "AutoLead — Lead Generation SaaS",
+      "slug": "autolead",
+      "summary": "A lead research and extraction workflow spanning authenticated projects, jobs, companies, deduplication, and spreadsheet delivery.",
+      "content": "A lead research and extraction workflow spanning authenticated projects, jobs, companies, deduplication, and spreadsheet delivery.",
+      "status": "In development",
+      "category": "Automation",
+      "featured": true,
+      "thumbnail": "",
+      "problem": "A practical workflow needs dependable data and clear user interactions.",
+      "solution": "A modular, validated application turns the workflow into maintainable software.",
+      "architecture": "API-first services with typed contracts, relational persistence, and a responsive client.",
+      "features": [],
+      "challenges": "Keeping data consistent across connected product flows.",
+      "learned": "Clear models and incremental validation reduce complexity.",
+      "stack": [
+        "FastAPI",
+        "PostgreSQL",
+        "React",
+        "Firecrawl",
+        "n8n"
+      ],
+      "github_url": null,
+      "live_url": null,
+      "start_date": null,
+      "end_date": null,
+      "order": 0,
+      "seo_title": "",
+      "seo_description": "",
+      "published": true,
+      "created_at": "2026-07-27T09:34:03",
+      "updated_at": "2026-07-27T09:34:03",
+      "media": []
+    },
+    {
+      "id": 2,
+      "title": "Social Media Application",
+      "slug": "social-media-application",
+      "summary": "A full-stack social platform with protected routes, profiles, posts, comments, likes, and pagination.",
+      "content": "A full-stack social platform with protected routes, profiles, posts, comments, likes, and pagination.",
+      "status": "Completed",
+      "category": "Full-Stack Demos",
+      "featured": true,
+      "thumbnail": "",
+      "problem": "A practical workflow needs dependable data and clear user interactions.",
+      "solution": "A modular, validated application turns the workflow into maintainable software.",
+      "architecture": "API-first services with typed contracts, relational persistence, and a responsive client.",
+      "features": [],
+      "challenges": "Keeping data consistent across connected product flows.",
+      "learned": "Clear models and incremental validation reduce complexity.",
+      "stack": [
+        "FastAPI",
+        "PostgreSQL",
+        "React",
+        "JWT"
+      ],
+      "github_url": null,
+      "live_url": null,
+      "start_date": null,
+      "end_date": null,
+      "order": 1,
+      "seo_title": "",
+      "seo_description": "",
+      "published": true,
+      "created_at": "2026-07-27T09:34:03",
+      "updated_at": "2026-07-27T09:34:03",
+      "media": []
+    },
+    {
+      "id": 3,
+      "title": "Student Batch Group System",
+      "slug": "student-batch-group-system",
+      "summary": "A private batch community with UUID joining, announcements, member administration, posts, likes, and comments.",
+      "content": "A private batch community with UUID joining, announcements, member administration, posts, likes, and comments.",
+      "status": "Completed",
+      "category": "Backend Systems",
+      "featured": true,
+      "thumbnail": "",
+      "problem": "A practical workflow needs dependable data and clear user interactions.",
+      "solution": "A modular, validated application turns the workflow into maintainable software.",
+      "architecture": "API-first services with typed contracts, relational persistence, and a responsive client.",
+      "features": [],
+      "challenges": "Keeping data consistent across connected product flows.",
+      "learned": "Clear models and incremental validation reduce complexity.",
+      "stack": [
+        "FastAPI",
+        "SQLAlchemy",
+        "React",
+        "UUID"
+      ],
+      "github_url": null,
+      "live_url": null,
+      "start_date": null,
+      "end_date": null,
+      "order": 2,
+      "seo_title": "",
+      "seo_description": "",
+      "published": true,
+      "created_at": "2026-07-27T09:34:03",
+      "updated_at": "2026-07-27T09:34:03",
+      "media": []
+    },
+    {
+      "id": 4,
+      "title": "Book Question-Answering RAG System",
+      "slug": "book-rag-system",
+      "summary": "A planned retrieval system for asking questions about books with passage-level references.",
+      "content": "A planned retrieval system for asking questions about books with passage-level references.",
+      "status": "Planned",
+      "category": "AI Works",
+      "featured": true,
+      "thumbnail": "",
+      "problem": "A practical workflow needs dependable data and clear user interactions.",
+      "solution": "A modular, validated application turns the workflow into maintainable software.",
+      "architecture": "API-first services with typed contracts, relational persistence, and a responsive client.",
+      "features": [],
+      "challenges": "Keeping data consistent across connected product flows.",
+      "learned": "Clear models and incremental validation reduce complexity.",
+      "stack": [
+        "RAG",
+        "OpenAI API",
+        "Python"
+      ],
+      "github_url": null,
+      "live_url": null,
+      "start_date": null,
+      "end_date": null,
+      "order": 3,
+      "seo_title": "",
+      "seo_description": "",
+      "published": true,
+      "created_at": "2026-07-27T09:34:03",
+      "updated_at": "2026-07-27T09:34:03",
+      "media": []
+    },
+    {
+      "id": 5,
+      "title": "AI Exercise Trainer",
+      "slug": "ai-exercise-trainer",
+      "summary": "Pose-aware feedback for push-ups, squats, and planks using computer vision and ML concepts.",
+      "content": "Pose-aware feedback for push-ups, squats, and planks using computer vision and ML concepts.",
+      "status": "Prototype",
+      "category": "Computer Vision",
+      "featured": true,
+      "thumbnail": "",
+      "problem": "A practical workflow needs dependable data and clear user interactions.",
+      "solution": "A modular, validated application turns the workflow into maintainable software.",
+      "architecture": "API-first services with typed contracts, relational persistence, and a responsive client.",
+      "features": [],
+      "challenges": "Keeping data consistent across connected product flows.",
+      "learned": "Clear models and incremental validation reduce complexity.",
+      "stack": [
+        "MediaPipe",
+        "OpenCV",
+        "Random Forest",
+        "TensorFlow"
+      ],
+      "github_url": null,
+      "live_url": null,
+      "start_date": null,
+      "end_date": null,
+      "order": 4,
+      "seo_title": "",
+      "seo_description": "",
+      "published": true,
+      "created_at": "2026-07-27T09:34:03",
+      "updated_at": "2026-07-27T09:34:03",
+      "media": []
+    },
+    {
+      "id": 6,
+      "title": "Vehicle Speed & License Plate System",
+      "slug": "vehicle-speed-license-plate",
+      "summary": "Vehicle detection, tracking, speed estimation, and planned OCR-assisted plate recognition.",
+      "content": "Vehicle detection, tracking, speed estimation, and planned OCR-assisted plate recognition.",
+      "status": "In development",
+      "category": "Computer Vision",
+      "featured": true,
+      "thumbnail": "",
+      "problem": "A practical workflow needs dependable data and clear user interactions.",
+      "solution": "A modular, validated application turns the workflow into maintainable software.",
+      "architecture": "API-first services with typed contracts, relational persistence, and a responsive client.",
+      "features": [],
+      "challenges": "Keeping data consistent across connected product flows.",
+      "learned": "Clear models and incremental validation reduce complexity.",
+      "stack": [
+        "YOLOv8",
+        "OpenCV",
+        "Object Tracking"
+      ],
+      "github_url": null,
+      "live_url": null,
+      "start_date": null,
+      "end_date": null,
+      "order": 5,
+      "seo_title": "",
+      "seo_description": "",
+      "published": true,
+      "created_at": "2026-07-27T09:34:03",
+      "updated_at": "2026-07-27T09:34:03",
+      "media": []
+    },
+    {
+      "id": 7,
+      "title": "Machine Learning Study Projects",
+      "slug": "machine-learning-projects",
+      "summary": "House-price, Titanic survival, heart-disease, and loan-approval prediction studies.",
+      "content": "House-price, Titanic survival, heart-disease, and loan-approval prediction studies.",
+      "status": "Completed",
+      "category": "Data and ML",
+      "featured": false,
+      "thumbnail": "",
+      "problem": "A practical workflow needs dependable data and clear user interactions.",
+      "solution": "A modular, validated application turns the workflow into maintainable software.",
+      "architecture": "API-first services with typed contracts, relational persistence, and a responsive client.",
+      "features": [],
+      "challenges": "Keeping data consistent across connected product flows.",
+      "learned": "Clear models and incremental validation reduce complexity.",
+      "stack": [
+        "Scikit-learn",
+        "Pandas",
+        "NumPy",
+        "Jupyter"
+      ],
+      "github_url": null,
+      "live_url": null,
+      "start_date": null,
+      "end_date": null,
+      "order": 6,
+      "seo_title": "",
+      "seo_description": "",
+      "published": true,
+      "created_at": "2026-07-27T09:34:03",
+      "updated_at": "2026-07-27T09:34:03",
+      "media": []
+    }
+  ],
+  "skill_groups": [
+    {
+      "name": "Backend & APIs",
+      "skills": [
+        {
+          "name": "Python",
+          "level": "Hands-on"
+        },
+        {
+          "name": "FastAPI",
+          "level": "Hands-on"
+        },
+        {
+          "name": "REST APIs",
+          "level": "Hands-on"
+        },
+        {
+          "name": "JWT authentication",
+          "level": "Hands-on"
+        },
+        {
+          "name": "SQLAlchemy",
+          "level": "Hands-on"
+        },
+        {
+          "name": "Alembic",
+          "level": "Hands-on"
+        },
+        {
+          "name": "Pydantic",
+          "level": "Hands-on"
+        },
+        {
+          "name": "CRUD architecture",
+          "level": "Hands-on"
+        }
+      ]
+    },
+    {
+      "name": "Databases",
+      "skills": [
+        {
+          "name": "PostgreSQL",
+          "level": "Hands-on"
+        },
+        {
+          "name": "SQLite",
+          "level": "Hands-on"
+        },
+        {
+          "name": "Schema design",
+          "level": "Hands-on"
+        },
+        {
+          "name": "Migrations",
+          "level": "Hands-on"
+        },
+        {
+          "name": "Data validation",
+          "level": "Hands-on"
+        }
+      ]
+    },
+    {
+      "name": "Frontend & full stack",
+      "skills": [
+        {
+          "name": "React",
+          "level": "Hands-on"
+        },
+        {
+          "name": "Vite",
+          "level": "Hands-on"
+        },
+        {
+          "name": "JavaScript",
+          "level": "Hands-on"
+        },
+        {
+          "name": "HTML",
+          "level": "Hands-on"
+        },
+        {
+          "name": "CSS",
+          "level": "Hands-on"
+        },
+        {
+          "name": "Responsive UI",
+          "level": "Hands-on"
+        }
+      ]
+    },
+    {
+      "name": "AI, ML & vision",
+      "skills": [
+        {
+          "name": "OpenAI API",
+          "level": "Working knowledge"
+        },
+        {
+          "name": "Prompt engineering",
+          "level": "Working knowledge"
+        },
+        {
+          "name": "RAG concepts",
+          "level": "Working knowledge"
+        },
+        {
+          "name": "Scikit-learn",
+          "level": "Working knowledge"
+        },
+        {
+          "name": "OpenCV",
+          "level": "Working knowledge"
+        },
+        {
+          "name": "YOLOv8",
+          "level": "Working knowledge"
+        },
+        {
+          "name": "MediaPipe",
+          "level": "Working knowledge"
+        }
+      ]
+    },
+    {
+      "name": "Automation & data",
+      "skills": [
+        {
+          "name": "Firecrawl",
+          "level": "Working knowledge"
+        },
+        {
+          "name": "n8n",
+          "level": "Working knowledge"
+        },
+        {
+          "name": "Google Sheets",
+          "level": "Working knowledge"
+        },
+        {
+          "name": "Pandas",
+          "level": "Working knowledge"
+        },
+        {
+          "name": "NumPy",
+          "level": "Working knowledge"
+        },
+        {
+          "name": "Excel",
+          "level": "Working knowledge"
+        }
+      ]
+    },
+    {
+      "name": "Tools & deployment",
+      "skills": [
+        {
+          "name": "Git",
+          "level": "Working knowledge"
+        },
+        {
+          "name": "GitHub",
+          "level": "Working knowledge"
+        },
+        {
+          "name": "Docker",
+          "level": "Working knowledge"
+        },
+        {
+          "name": "Postman",
+          "level": "Working knowledge"
+        },
+        {
+          "name": "Render",
+          "level": "Working knowledge"
+        },
+        {
+          "name": "Vercel",
+          "level": "Working knowledge"
+        }
+      ]
+    }
+  ],
+  "experiences": [
+    {
+      "type": "Remote · Part-time internship",
+      "id": 1,
+      "bullets": [
+        "Supporting software development activities",
+        "Working with backend and automation technologies",
+        "Business and lead research",
+        "Assisting with technical product workflows",
+        "Learning production-oriented development practices"
+      ],
+      "published": true,
+      "updated_at": "2026-07-27T09:34:03",
+      "company": "Torkiva Inc.",
+      "role": "Business Development & Software Development Intern",
+      "period": "Current",
+      "order": 0,
+      "created_at": "2026-07-27T09:34:03"
+    }
+  ],
+  "socials": {
+    "github": "https://github.com/rakibahmedhimel",
+    "facebook": "https://www.facebook.com/rakibvhy/",
+    "email": "mailto:rakib.himel.39@gmail.com",
+    "whatsapp": "https://wa.me/8801521729372"
+  },
+  "settings": {
+    "location": "Dhaka, Bangladesh",
+    "email": "rakib.himel.39@gmail.com",
+    "phone": "+8801521729372",
+    "resume_url": ""
+  }
+}

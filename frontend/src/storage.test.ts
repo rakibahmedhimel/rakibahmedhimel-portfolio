@@ -1,0 +1,11 @@
+import {beforeEach,describe,expect,it,vi} from "vitest";
+import {snapshot} from "./content/snapshot";
+const values=new Map<string,string>();
+Object.defineProperty(globalThis,"localStorage",{value:{getItem:vi.fn((k:string)=>values.get(k)??null),setItem:vi.fn((k:string,v:string)=>values.set(k,v)),removeItem:vi.fn((k:string)=>values.delete(k))}});
+import {PUBLIC_CACHE_KEY,readPublicCache,writePublicCache} from "./storage";
+describe("versioned portfolio cache",()=>{beforeEach(()=>values.clear());
+ it("recovers from malformed JSON",()=>{values.set(PUBLIC_CACHE_KEY,"{broken");expect(readPublicCache(snapshot)).toBe(snapshot);expect(values.has(PUBLIC_CACHE_KEY)).toBe(false)});
+ it("rejects structurally invalid and outdated data",()=>{values.set(PUBLIC_CACHE_KEY,JSON.stringify({schemaVersion:1,data:{projects:null}}));expect(readPublicCache(snapshot)).toBe(snapshot)});
+ it("round trips only validated content",()=>{expect(writePublicCache(snapshot)).toBe(true);expect(readPublicCache(snapshot).projects.length).toBe(snapshot.projects.length)});
+ it("survives storage security errors",()=>{vi.mocked(localStorage.getItem).mockImplementationOnce(()=>{throw new Error("denied")});expect(readPublicCache(snapshot)).toBe(snapshot)});
+});

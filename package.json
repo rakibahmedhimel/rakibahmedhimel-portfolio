@@ -1,0 +1,11 @@
+{
+  "name": "rakib-portfolio",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm --prefix frontend run dev\" \"npm --prefix backend run dev\"",
+    "build": "npm --prefix frontend run build",
+    "test": "npm --prefix frontend run test && npm --prefix backend run test",
+    "install:all": "npm --prefix frontend install && python -m pip install -r backend/requirements.txt"
+  },
+  "devDependencies": { "concurrently": "^9.1.2" }
+}
